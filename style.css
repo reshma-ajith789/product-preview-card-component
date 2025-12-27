@@ -1,0 +1,171 @@
+/* DESKTOP and TABLET */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    height: 100%;
+}
+
+:root {
+    /* Colors */
+    --color-white: #FFFFFF;
+    --color-cream: #F2EAE2;
+    --color-black: #1C232B;
+    --color-grey: #6C7289;
+    --color-green-500: #3D8168;
+    --color-green-700: #1A4032;
+
+    /* Font families */
+   --font-family-fraunces: "Fraunces", serif; 
+   --font-family-montserrat: "Montserrat", sans-serif;;
+
+    /* Font sizes */
+    --font-size-text-preset-1: 2rem;
+    --font-size-text-preset-2: 0.875rem;
+    --font-size-text-preset-3: 0.875rem;
+    --font-size-text-preset-4: 0.75rem;
+    --font-size-text-preset-5: 0.8125rem;
+
+    /* Font weights */
+    --font-weight-fraunces-bold: 700;
+    --font-weight-montserrat-bold: 700;
+    --font-weight-montserrat-medium: 500;
+    
+    /* Spacing */
+    --spacing-50: 0.25rem;
+    --spacing-100: 0.5rem;
+    --spacing-200: 1rem;
+    --spacing-300: 1.5rem;
+    --spacing-400: 2rem;
+    --spacing-500: 2.5rem;
+}
+
+body {
+    font-family: var(--font-family-montserrat);
+    font-style: normal;
+    background-color: var(--color-cream);
+}
+
+main {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+article.product-card {
+    max-width: 37.5rem;
+    display: flex;
+    background-color: var(--color-white);
+    border-radius: 0.5rem;
+}
+
+img.product-image {
+    height: 100%;
+    max-width: 18.75rem;
+    border-radius: 0.5rem 0 0 0.5rem;
+}
+
+section.product-details {
+    padding: var(--spacing-400);
+}
+
+#product-name {
+    font-size: var(--font-size-text-preset-4);
+    font-weight: var(--font-weight-montserrat-medium);
+    line-height: 1.2;
+    letter-spacing: 0.3125rem;
+    color: var(--color-grey);
+    text-transform: uppercase;
+    margin-bottom: var(--spacing-300);
+}
+
+h1#product-heading {
+    font-family: var(--font-family-fraunces);
+    font-size: var(--font-size-text-preset-1);
+    font-weight: var(--font-weight-fraunces-bold);
+    line-height: 1;
+    letter-spacing: 0;
+    color: var(--color-black);
+    margin-bottom: var(--spacing-300);
+}
+
+.product-description {
+    font-size: var(--font-size-text-preset-3);
+    font-weight: var(--font-weight-montserrat-medium);
+    line-height: 1.6;
+    letter-spacing: 0;
+    color: var(--color-grey);
+    margin-bottom: var(--spacing-400);
+}
+
+.product-price-section {
+    display: flex;
+    gap: var(--spacing-200);
+    margin-bottom: var(--spacing-400);
+    align-items: center;
+}
+
+.product-price-section > .product-discounted-price {
+    font-family: var(--font-family-fraunces);
+    font-size: var(--font-size-text-preset-1);
+    font-weight: var(--font-weight-fraunces-bold);
+    line-height: 1;
+    letter-spacing: 0;
+    color: var(--color-green-500);
+}
+
+.product-price-section > .product-original-price {
+    font-size: var(--font-size-text-preset-5);
+    font-weight: var(--font-weight-montserrat-medium);
+    line-height: 1.2;
+    letter-spacing: 0;
+    color: var(--color-grey);
+    text-decoration: line-through;
+}
+
+button.product-add-to-cart-button {
+    display: flex;
+    justify-content: center;
+    gap: var(--spacing-100);
+    background-color: var(--color-green-500);
+    padding: 1rem 2rem;
+    border: 1px solid #979797;
+    border-radius: 0.5rem;
+    width: 100%;
+    cursor: pointer;
+}
+
+.product-cart-icon {
+    width: 18px;
+    height: 18px;
+}
+
+.product-add-to-cart-text {
+    font-family: var(--font-family-montserrat);
+    font-size: var(--font-size-text-preset-2);
+    font-weight: var(--font-weight-montserrat-bold);
+    line-height: 1.1;
+    letter-spacing: 0;
+    color: var(--color-white);
+}
+
+button.product-add-to-cart-button:hover {
+    background-color: var(--color-green-700);
+}
+
+/* MOBILE and below */
+@media screen and (max-width: 48rem) {
+    article.product-card {
+        flex-direction: column;
+        max-width: 21.875rem;
+    }
+
+    picture .product-image {
+        max-width: 100%;
+        border-radius: 0.5rem 0.5rem 0 0;
+    }
+}
